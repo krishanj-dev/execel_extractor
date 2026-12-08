@@ -1,0 +1,8 @@
+pymupdf
+pandas
+openpyxl
+google-genai
+pydantic
+python-dotenv
+requests
+tqdm
