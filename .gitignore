@@ -1,5 +1,14 @@
-venv/
-venv312/
-.env
+# Research papers (keep locally)
+papers/
+
+# Python
 __pycache__/
+*.py[cod]
+venv/
+.venv/
+
+# Environment variables
+.env
+
+# Generated outputs
 output/
